@@ -18,7 +18,8 @@ In this prototype,the user can search jobs by job description(such as programmin
 2. Input 'C' in 'job description' input box, meanwhile input 'sf' in 'location' input box, and click the checkbox.
 
 ## Searching Results
-![](https://i.postimg.cc/LhKcVMMg/search.png)
+![](https://i.postimg.cc/N0M9qkYN/1-20210329113055.png)
+![](https://i.postimg.cc/L6D89gxG/2-20210329113037.png)
 
 ## Details Results
 ![](https://i.postimg.cc/g022h3sF/detail.png)
