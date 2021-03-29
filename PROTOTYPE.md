@@ -18,7 +18,7 @@ In this prototype,the user can search jobs by job description(such as programmin
 [https://jobs.github.com/positions.json?description=python&location=new+york](https://jobs.github.com/positions.json?description=python&location=new+york)
 
 ## Searching Results
-
+![](https://i.postimg.cc/LhKcVMMg/search.png)
 
 ## Details Results
 
