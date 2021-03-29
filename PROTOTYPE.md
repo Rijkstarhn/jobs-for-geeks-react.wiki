@@ -14,8 +14,7 @@ In this prototype,the user can search jobs by job description(such as programmin
 
 
 ## Example Queries
-[https://jobs.github.com/positions.json?description=ruby&page=1](https://jobs.github.com/positions.json?description=ruby&page=1)\
-[https://jobs.github.com/positions.json?description=python&location=new+york](https://jobs.github.com/positions.json?description=python&location=new+york)
+Input 'C' in 'job description' input box, meanwhile input 'sf' in 'location' input box, and click the checkbox.
 
 ## Searching Results
 ![](https://i.postimg.cc/LhKcVMMg/search.png)
