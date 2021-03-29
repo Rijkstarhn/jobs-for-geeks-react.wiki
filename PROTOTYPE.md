@@ -6,7 +6,7 @@ Team member：Dan Yin, Chen Wang, Rui Wang, Zhenjie Zhou
 
 ## API
 GitHub Jobs API\
-[https://jobs.github.com/api](https://jobs.github.com/api)
+[https://jobs.github.com/api\](https://jobs.github.com/api)
 Search criteria: job description, language preference, term, location, remote, full time/part time, or any combination. All parameters are optional.
 
 ## Description
