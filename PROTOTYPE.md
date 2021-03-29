@@ -14,7 +14,8 @@ In this prototype,the user can search jobs by job description(such as programmin
 
 
 ## Example Queries
-Input 'C' in 'job description' input box, meanwhile input 'sf' in 'location' input box, and click the checkbox.
+1. Input 'C' in 'job description' input box, and click the checkbox.
+2. Input 'C' in 'job description' input box, meanwhile input 'sf' in 'location' input box, and click the checkbox.
 
 ## Searching Results
 ![](https://i.postimg.cc/LhKcVMMg/search.png)
