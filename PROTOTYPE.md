@@ -21,5 +21,5 @@ In this prototype,the user can search jobs by job description(such as programmin
 ![](https://i.postimg.cc/LhKcVMMg/search.png)
 
 ## Details Results
-
+![](https://i.postimg.cc/g022h3sF/detail.png)
 
